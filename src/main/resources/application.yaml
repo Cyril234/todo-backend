@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: jdbc:sqlserver://todo-list-database-server-v2.database.windows.net:1433;database=free-sql-db-7712752;user=cyril@todo-list-database-server-v2;password=${DB_PASSWORD:your_password_here};encrypt=true;trustServerCertificate=false;hostNameInCertificate=*.database.windows.net;loginTimeout=30;
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+    username: cyril@todo-list-database-server-v2
+    password: ${DB_PASSWORD}
+
+  jpa:
+    database-platform: org.hibernate.dialect.SQLServerDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
